@@ -4,31 +4,40 @@
 <head>
   <title>Hero Preview</title>
   <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 </head>
+<style>
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-fadeIn {
+  animation: fadeIn 1s ease forwards;
+}
+</style>
+<body class="bg-black text-white font-[Inter] flex items-center justify-center min-h-screen relative overflow-hidden">
 
-<body class="bg-black text-white flex items-center justify-center min-h-screen">
+  <div class="text-center max-w-2xl animate-fadeIn">
 
-  <div class="text-center max-w-2xl">
-    
-    <h1 class="text-5xl font-bold">
-      Modern Digital Infrastructure
-    </h1>
+  <h1 class="text-5xl font-extrabold bg-gradient-to-r from-white to-gray-400 bg-clip-text text-transparent">
+    Modern Digital Infrastructure
+  </h1>
 
-    <p class="mt-4 text-gray-400">
-      Fast. Secure. Scalable solutions for growing businesses.
-    </p>
+  <p class="mt-6 text-gray-400 text-lg">
+    Fast. Secure. Scalable solutions for growing businesses.
+  </p>
 
-    <div class="mt-6 space-x-4">
-      <button class="bg-white text-black px-6 py-2">
-        Get Started
-      </button>
+  <div class="mt-8 space-x-4">
+    <button class="bg-white text-black px-6 py-3 font-semibold hover:scale-105 transition duration-300">
+      Get Started
+    </button>
 
-      <button class="border border-gray-500 px-6 py-2">
-        Learn More
-      </button>
-    </div>
-
+    <button class="border border-gray-600 px-6 py-3 hover:border-white hover:text-white transition duration-300">
+      Learn More
+    </button>
   </div>
+
+</div>
 
 </body>
 </html>
